@@ -1,17 +1,23 @@
 [app]
 title = Сто к одному
 package.name = sto_k_odnomu
-package.domain = org.example.stokodnomu
+package.domain = org.test
+
 source.dir = .
-source.include_exts = py
-version = 1.0
-requirements = python3,kivy
+source.filename = main.py
+source.include_exts = py,png,jpg,jpeg,mp3,json
+
+version = 1.0.0
+
+requirements = python3==3.10.0,hostpython3==3.10.0,kivy==2.3.0
+
 orientation = portrait
 fullscreen = 1
-android.api = 31
+
+android.api = 33
 android.minapi = 21
+android.ndk = 25b
 android.archs = arm64-v8a
-android.allow_backup = True
 
 [buildozer]
 log_level = 2
