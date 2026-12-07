@@ -67,7 +67,7 @@ jobs:
       - name: Install Python dependencies and Buildozer
         run: |
           pip install --upgrade pip setuptools wheel
-          pip install git+https://github.com/kivy/buildozer.git
+          pip install buildozer==1.5.1
           pip install "cython<3.0" virtualenv
 
       - name: Build APK with Buildozer
@@ -78,3 +78,4 @@ jobs:
         with:
           name: sto-k-odnomu-apk
           path: bin/*.apk
+
